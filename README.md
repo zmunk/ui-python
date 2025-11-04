@@ -1,4 +1,4 @@
-[![PyPI](https://pypi.org/project/zmunk-ui/1.0.0/)](https://pypi.org/project/zmunk-ui/)
+![PyPI - Version](https://img.shields.io/pypi/v/zmunk-ui)
 
 # Script utilities
 
